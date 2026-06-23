@@ -1,6 +1,13 @@
 export const content = {
     data: [
         {
+            "productName": "Auferet",
+            "category": ["Games", "Storytelling", "Chatbots"],
+            "description": "AI game master for solo text adventures and tabletop RPGs that remembers your story and reads your uploaded lore.",
+            "link": "https://auferet.com",
+            "rating": "4.5"
+        },
+        {
             "productName": "ChatGPT",
             "category": ["Chatbots", "Communication"],
             "description": "OpenAI's conversational model.",
