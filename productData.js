@@ -1,5 +1,6 @@
 export const content = {
     data: [
+        {"productName": "LobbyClip", "category": ["VideoTools", "CreativeAI"], "description": "Creates short AI duo videos from two photos of friends, couples or pets. Paid one-time credits from $4.99; limited Google-sign-in trial has time-window, capacity and availability conditions.", "link": "https://www.lobbyclip.com/", "rating": "Not rated"},
         {
             "productName": "ChatGPT",
             "category": ["Chatbots", "Communication"],
